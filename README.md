@@ -28,3 +28,7 @@ To land a software engineering role where I can keep learning, build meaningful 
 ---
 
 _UNLV | B.S. Computer Science | Las Vegas, NV_
+
+## Resume
+
+[📄 View My Resume](2025_Resume.pdf)
